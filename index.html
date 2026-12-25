@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>العارف!</title>
+  <meta name="description" content="لعبة أسئلة مصرية شبابية: 7 أقسام و70 سؤال و30 ثانية لكل سؤال. كورة، سوشيال ميديا، ذكاء اصطناعي، سينما، معلومات عامة وألغاز.">
+
+  <link rel="icon" type="image/png" href="assets/img/لوجو العارف.jpeg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== الهيدر ===== -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/img/لوجو العارف.jpeg" alt="أيقونة ورينا الفحل اللي جواك">
+        <span>العارف</span>
+      </a>
+
+      <nav class="nav">
+        <a href="index.html" class="active">الرئيسية</a>
+        <a href="categories.html">التحديات</a>
+        <a href="about.html">عن اللعبة</a>
+      </nav>
+    </div>
+  </header>
+<p></p>
+  <!-- ===== أول حاجة اللاعب بيشوفها ===== -->
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-inner">
+
+          <div>
+            <span class="eyebrow">🎮 تحدي بينك وبين صحابك</span>
+
+            <h1>
+              ورينا العارف
+              <span class="gradient-text">اللي جواك!</span> 🔥
+            </h1>
+
+            <p class="lead">
+              ٧ أقسام، ٧٠ سؤال، و٣٠ ثانية لكل سؤال.
+              كورة وسوشيال ميديا وذكاء اصطناعي وسينما وألغاز..
+              ورينا نفسك تقدر تجاوب ولا هتفتي 🤨
+            </p>
+
+            <div class="hero-actions">
+              <a href="categories.html" class="btn btn-primary">يلا نبدأ 🚀</a>
+              <a href="about.html" class="btn btn-ghost">عن اللعبة 👀</a>
+            </div>
+
+            <div class="hero-stats">
+              <div class="stat-chip">🗂️ <strong>٧</strong> أقسام</div>
+              <div class="stat-chip">❓ <strong>٧٠</strong> سؤال</div>
+              <div class="stat-chip">⏱️ <strong>٣٠</strong> ثانية للسؤال</div>
+            </div>
+
+            <!-- هنا بتظهر أحسن نتيجة للاعب (بتتقرأ من localStorage) -->
+            <div class="best-score" id="bestScore"></div>
+          </div>
+
+          <div class="hero-art">
+            <img src="assets/img/العارف.jpeg" alt="ورينا الفحل اللي جواك، مع تميمة الدماغ المتوجة وعناصر التحدي">
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== إزاي بتلعب ===== -->
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">إزاي بتلعب؟ <span class="gradient-text">٣ خطوات وخلاص</span></h2>
+        <p class="section-sub">مفيش تسجيل ولا حاجة.. ادخل والعب على طول.</p>
+
+        <div class="categories-grid">
+
+          <div class="card" style="--cat-color:#22d3ee">
+            <div class="category-emoji">🎯</div>
+            <h3>١. اختار التحدي</h3>
+            <p>٧ تحديات، وكل تحدي فيه ١٠ أسئلة. لو مش عارف تختار، خد «عك دماغك» وخليها على الله 🎲</p>
+          </div>
+
+          <div class="card" style="--cat-color:#8b5cf6">
+            <div class="category-emoji">⏱️</div>
+            <h3>٢. جاوب في ٣٠ ثانية</h3>
+            <p>كل سؤال معاه ٣٠ ثانية. لو الوقت خلص، السؤال بيتعدّي لوحده وبيتحسب عليك.</p>
+          </div>
+
+          <div class="card" style="--cat-color:#ff2e97">
+            <div class="category-emoji">🏆</div>
+            <h3>٣. شوف نتيجتك</h3>
+            <p>في الآخر بنوريك نتيجتك ونسبة نجاحك، ومراجعة كل سؤال وإيه الإجابة الصح.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== دعوة للعب ===== -->
+    <section class="section">
+      <div class="container">
+        <div class="card" style="text-align:center; padding:44px 26px;">
+          <h2 class="section-title">مستعد؟ <span class="gradient-text">الفحل اللي جواك مستني</span> 😎</h2>
+          <p class="section-sub">اختار تحديك وابدأ.. وقول لصحابك نتيجتك بعدها.</p>
+          <a href="categories.html" class="btn btn-primary">اختار التحدي وابدأ 🔥</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== الفوتر ===== -->
+  <footer class="site-footer">
+    <p>دخلت التحدي؟ خلاص مفيش رجوع.. ورينا آخرك يا نجم! 🔥</p>
+  </footer>
+
+  <!-- ملف الأسئلة الأول، وبعده ملف اللوجيك -->
+  <script src="js/questions.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

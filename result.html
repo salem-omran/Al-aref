@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>نتيجتك 🏆</title>
+  <meta name="description" content="شوف نتيجتك ونسبة نجاحك ومراجعة كل سؤال مع الإجابة الصح.">
+
+  <link rel="icon" type="image/png" href="assets/img/logo-icon.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== الهيدر ===== -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/img/logo-icon.png" alt="أيقونة ورينا الفحل اللي جواك">
+        <span>ورينا الفحل</span>
+      </a>
+
+      <nav class="nav">
+        <a href="index.html">الرئيسية</a>
+        <a href="categories.html">التحديات</a>
+        <a href="about.html">عن اللعبة</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- ===== لو اللاعب دخل الصفحة من غير ما يلعب ===== -->
+    <div id="emptyState" style="display:none; text-align:center; padding:80px 20px;">
+      <div style="font-size:3rem; margin-bottom:10px;">🤔</div>
+      <h1 class="section-title">لسه مفيش نتيجة يا نجم</h1>
+      <p class="section-sub">اختار تحدي والعب الأول، وبعدها هتلاقي نتيجتك هنا.</p>
+      <a href="categories.html" class="btn btn-primary">اختار التحدي وابدأ 🔥</a>
+    </div>
+
+    <!-- ===== صفحة النتيجة ===== -->
+    <div id="resultPage" style="display:none;">
+
+      <div class="result-hero">
+        <span class="eyebrow">🏁 خلصت الجيم</span>
+        <h1>نتيجتك يا <span class="gradient-text">فحل</span> 💪</h1>
+        <p class="result-cat" id="resultCategory">—</p>
+
+        <!-- دايرة النسبة -->
+        <div class="score-ring">
+          <svg viewBox="0 0 210 210" aria-hidden="true">
+            <defs>
+              <linearGradient id="scoreGradient" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#22d3ee"/>
+                <stop offset="0.5" stop-color="#8b5cf6"/>
+                <stop offset="1" stop-color="#ff2e97"/>
+              </linearGradient>
+            </defs>
+            <circle class="track" cx="105" cy="105" r="88"></circle>
+            <circle class="bar" id="scoreRingBar" cx="105" cy="105" r="88"></circle>
+          </svg>
+          <div class="score-inner">
+            <div class="score-percent" id="scorePercent">0٪</div>
+            <small>نسبة نجاحك</small>
+          </div>
+        </div>
+
+        <!-- رسالة الأداء -->
+        <div class="performance" id="performanceMessage">—</div>
+
+        <!-- نتيجتك بالنقط -->
+        <p class="score-line" id="scoreLine">—</p>
+      </div>
+
+      <!-- الأرقام -->
+      <div class="result-stats">
+        <div class="result-stat correct">
+          <div class="num" id="statCorrect">0</div>
+          <div class="lbl">إجابات صح ✅</div>
+        </div>
+        <div class="result-stat wrong">
+          <div class="num" id="statWrong">0</div>
+          <div class="lbl">إجابات غلط ❌</div>
+        </div>
+        <div class="result-stat skipped">
+          <div class="num" id="statSkipped">0</div>
+          <div class="lbl">معدية ⏰</div>
+        </div>
+        <div class="result-stat total">
+          <div class="num" id="statTotal">0</div>
+          <div class="lbl">إجمالي الأسئلة 📝</div>
+        </div>
+      </div>
+
+      <!-- الأزرار -->
+      <div class="result-actions">
+        <button class="btn btn-primary" id="playAgainBtn">العب تاني 😈</button>
+        <a href="categories.html" class="btn btn-ghost">اختار تحدي تاني 🎯</a>
+      </div>
+
+      <!-- مراجعة الأسئلة -->
+      <div class="section" style="padding-top:20px;">
+        <h2 class="section-title">مراجعة إجاباتك 📋</h2>
+        <p class="section-sub" id="reviewTitle">—</p>
+
+        <div class="review-list" id="reviewList"></div>
+      </div>
+
+      <div class="result-actions">
+        <button class="btn btn-primary" id="playAgainBtn2">العب تاني 😈</button>
+        <a href="categories.html" class="btn btn-ghost">اختار تحدي تاني 🎯</a>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- ===== الفوتر ===== -->
+  <footer class="site-footer">
+    <p>دخلت التحدي؟ خلاص مفيش رجوع.. ورينا آخرك يا نجم! 🔥</p>
+  </footer>
+
+  <script src="js/questions.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

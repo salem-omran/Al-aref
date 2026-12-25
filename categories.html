@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>اختار التحدي 😎</title>
+  <meta name="description" content="اختار من 7 أقسام: كورة، سوشيال ميديا، تكنولوجيا، سينما، معلومات عامة، ألغاز، أو أسئلة عشوائية.">
+
+  <link rel="icon" type="image/png" href="assets/img/لوجو العارف.jpeg">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== الهيدر ===== -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/img/لوجو العارف.jpeg" alt="أيقونة ورينا الفحل اللي جواك">
+        <span>العارف</span>
+      </a>
+
+      <nav class="nav">
+        <a href="index.html">الرئيسية</a>
+        <a href="categories.html" class="active">التحديات</a>
+        <a href="about.html">عن اللعبة</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+
+      <div style="text-align:center; margin-bottom:34px;">
+        <span class="eyebrow">٧ تحديات مستنيينك.. هتختار مين؟ 👀</span>
+        <h1 class="section-title">اختار التحدي اللي على مزاجك 😎</h1>
+        <p class="section-sub">كل تحدي فيه ١٠ أسئلة، وكل سؤال معاه ٣٠ ثانية.</p>
+      </div>
+
+      <!-- الكروت بتتبني من ملف questions.js عن طريق script.js -->
+      <div class="categories-grid" id="categoriesGrid"></div>
+
+      <!-- ملاحظة صغيرة -->
+      <div class="card" style="margin-top:30px; text-align:center;">
+        <p style="color:var(--muted); font-size:0.95rem;">
+          💡 كل تحدي فيه ١٠ أسئلة من السهل للصعب.
+          تحدي <b style="color:var(--neon-pink)">«عك دماغك»</b> بيجيب أسئلة عشوائية من كل المجالات،
+          فمش هتلعب نفس الأسئلة كل مرة.
+        </p>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- ===== الفوتر ===== -->
+  <footer class="site-footer">
+    <p>دخلت التحدي؟ خلاص مفيش رجوع.. ورينا آخرك يا نجم! 🔥</p>
+  </footer>
+
+  <script src="js/questions.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
