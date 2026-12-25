@@ -1,70 +1,103 @@
-# لعبة «ورينا الفحل اللي جواك» 🔥
+# العارف | Al-Aref 🧠
 
-لعبة أسئلة مصرية شبابية — مشروع ويب بـ **HTML + CSS + JavaScript** بس.
-مفيش أي مكتبات ولا فريموركس ولا سيرفر ولا إنترنت.
+**Al-Aref** is an interactive Arabic quiz game designed to test your knowledge across different categories through an engaging and entertaining experience.
 
----
-
-## إزاي تشغّل المشروع
-
-1. فك ضغط الفولدر في أي مكان (سطح المكتب مثلًا).
-2. دوس **دبل كليك** على `index.html`.
-3. اختار قسم، دوس «يلا بينا»، والعب.
-
-مش محتاج تسطّب أي حاجة، ومش محتاج نت: الخط والصور كلها جوه المشروع.
-
-> **مهم:** بيانات اللاعب (القسم والنتيجة وأحسن نتيجة) بتتخزن في `localStorage`
-> جوه المتصفح. افتح المشروع من نفس المكان بنفس المتصفح (Chrome أو Edge)،
-> ومتفتحوش في Incognito، عشان البيانات تفضل موجودة بعد ما تقفل وتفتح تاني.
+Built using **HTML, CSS, and Vanilla JavaScript**, the project provides a simple, responsive, and fully Arabic RTL interface without relying on external frameworks or libraries.
 
 ---
 
-## الملفات
+## Features
 
-| الملف | وظيفته |
+- **7 Quiz Categories:** Explore different topics and challenge your knowledge.
+- **Interactive Questions:** 10 questions per game, each with 4 answer choices.
+- **Time Challenge:** 30 seconds available for each question.
+- **Automatic Progression:** Questions are automatically skipped when time runs out.
+- **Final Results:** View your score, percentage, correct answers, incorrect answers, and skipped questions.
+- **Answer Review:** Review your answers alongside the correct ones after completing the quiz.
+- **Random Challenge:** Play a random quiz with questions selected from different categories.
+- **Best Score Tracking:** Save your highest score using browser Local Storage.
+- **Responsive Design:** Works on desktop, tablets, and mobile devices.
+- **Arabic RTL Interface:** Designed specifically for Arabic-speaking users.
+
+---
+
+## Technologies Used
+
+| Technology | Purpose |
 |---|---|
-| `index.html` | الصفحة الرئيسية |
-| `categories.html` | اختيار القسم (7 أقسام) |
-| `quiz.html` | الأسئلة والعداد (30 ثانية لكل سؤال) |
-| `result.html` | النتيجة + مراجعة كل سؤال |
-| `about.html` | عن اللعبة والقواعد والرسايل الرسمية |
-| `css/style.css` | كل الستايل (متغيرات، Flexbox، Grid، أنيميشن، Responsive) |
-| `js/questions.js` | الأقسام والأسئلة (60 سؤال + قسم عشوائي) |
-| `js/script.js` | اللوجيك: العداد، الاختيار، النتيجة، التخزين |
-| `assets/fonts/` | خط Cairo (عشان يشتغل بدون إنترنت) |
-| `assets/img/` | اللوجو وصورة الهيرو (SVG) |
+| HTML5 | Website structure |
+| CSS3 | Styling, animations, and responsive design |
+| JavaScript | Game logic and interactivity |
+| Local Storage | Saving player progress and best scores |
 
 ---
 
-## اللعبة فيها إيه؟
+## Project Structure
 
-- 7 أقسام، 10 أسئلة في كل جيم، 4 اختيارات لكل سؤال.
-- 30 ثانية لكل سؤال، ولما الوقت يخلص السؤال بيتعدّى لوحده وبيتحسب «معدية».
-- اللعبة **مش** بتقول صح ولا غلط بعد الاختيار — النتيجة كلها في الآخر.
-- الإجابة الصح = نقطة واحدة.
-- صفحة نتيجة فيها: النسبة، عدد الصح والغلط والمعدية، رسالة أداء، ومراجعة كل سؤال
-  (إجابتك + الإجابة الصح).
-- «العب تاني» و«اختار قسم تاني».
-- قسم «عك دماغك» بيجيب 10 أسئلة عشوائية من كل الأقسام.
-- تصميم Responsive بيشتغل على الموبايل والتتابلت والكمبيوتر، وواجهة عربي RTL.
+```text
+Al-Aref/
+│
+├── index.html
+├── categories.html
+├── quiz.html
+├── result.html
+├── about.html
+│
+├── css/
+│   └── style.css
+│
+├── js/
+│   ├── questions.js
+│   └── script.js
+│
+└── assets/
+    ├── fonts/
+    └── img/
+```
 
 ---
 
-## إزاي تمسح البيانات وتبدأ من الأول
+## How to Run
 
-1. افتح الصفحة → كليك يمين → **Inspect** (أو F12).
-2. تبويب **Application** → **Local Storage**.
-3. امسح المفاتيح `eqg_category` و `eqg_result` و `eqg_best`.
+1. Clone or download the repository.
+2. Open the project folder.
+3. Open `index.html` in your browser.
+4. Choose your favorite category and start playing!
 
-أو ببساطة: افتح المشروع في نافذة **Incognito** — هيبقى نظيف كل مرة
-(بس ساعتها البيانات مش بتتحفظ بعد القفل).
+**No installation, server, or external libraries required.**
 
 ---
 
-## إزاي تضيف قسم جديد؟
+## Data Storage
 
-1. افتح `js/questions.js` وضيف object جديد في مصفوفة `categories`
-   (بنفس الشكل: `id`, `name`, `emoji`, `desc`, `color`, `random`).
-2. ضيف مفتاح جديد في object `questions` بنفس الـ `id`، وفيه 10 أسئلة.
+The game uses browser `localStorage` to save:
 
-الكروت هتظهر لوحدها في صفحة الأقسام، وقسم «عك دماغك» هياخد من الأسئلة الجديدة تلقائيًا.
+- Selected category.
+- Latest game results.
+- Highest score.
+
+Your saved data remains available in the same browser unless browser storage is cleared.
+
+---
+
+## Customization
+
+You can add new categories and questions by editing:
+
+`js/questions.js`
+
+Follow the existing data structure to add categories and their corresponding questions.
+
+---
+
+## Developers
+
+**Salem Omran** – Backend Logic & JavaScript Development
+
+**Mohamed Osama** – Frontend Development & UI Design
+
+---
+
+## License
+
+This project was developed for educational purposes.
