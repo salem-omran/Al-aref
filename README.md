@@ -90,13 +90,6 @@ Follow the existing data structure to add categories and their corresponding que
 
 ---
 
-## Developers
-
-**Salem Omran** – Backend Logic & JavaScript Development
-
-
----
-
 ## License
 
 This project was developed for educational purposes.
