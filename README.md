@@ -94,7 +94,6 @@ Follow the existing data structure to add categories and their corresponding que
 
 **Salem Omran** – Backend Logic & JavaScript Development
 
-**Mohamed Osama** – Frontend Development & UI Design
 
 ---
 
